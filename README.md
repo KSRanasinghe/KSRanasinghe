@@ -65,11 +65,6 @@ Standalone Java SE application backed by MySQL with a layered architecture built
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KSRanasinghe&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Keshara's GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KSRanasinghe&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=KSRanasinghe&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
