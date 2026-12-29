@@ -52,9 +52,9 @@
 Full-stack point-of-sale system with a Spring Boot REST API backend and React frontend, backed by PostgreSQL. Implements stateless JWT auth with Spring Security and a layered architecture separating persistence from presentation.
 `Java` `Spring Boot` `Spring Security` `PostgreSQL` `React` `JWT` `Docker`
 
-#### [MealHut v2.0](https://github.com/KSRanasinghe/mealhut_v2.0)
-Java (Jakarta EE) restaurant e-commerce web app built with MVC architecture. Uses Hibernate ORM against MySQL, JWT-authenticated AJAX/JSON communication, and Mailtrap for email notifications. UI designed in Figma before implementation.
-`Java (Jakarta EE)` `Hibernate` `MySQL` `JWT` `AJAX` `Figma`
+#### [Crave Lab](https://github.com/KSRanasinghe/crave_lab)
+Full-stack restaurant ordering system — a customer ordering site and a live staff dashboard (Super Admin, Cashier, Kitchen) sharing one Spring Boot REST API with real-time WebSocket updates. Features phone-based OTP login, JWT with rotating refresh tokens, combo offers, and revenue reporting.
+`Java 25` `Spring Boot 4` `Spring Security` `PostgreSQL` `React 19` `TypeScript` `WebSocket` `Tailwind CSS`
 
 #### [NetBean Cafe](https://github.com/KSRanasinghe/cms)
 Standalone Java SE application backed by MySQL with a layered architecture built to support high-volume transactions. Includes secure authentication and sales/inventory reporting via Jasper Reports.
